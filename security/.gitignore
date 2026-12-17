@@ -1,0 +1,6 @@
+bin/
+obj/
+build/
+*.key
+*.pub
+__pycache__/

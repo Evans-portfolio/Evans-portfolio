@@ -22,3 +22,9 @@ I build full-stack applications and multiplayer games. My school projects explor
 
 - [React Concept Framework](https://github.com/Evans-portfolio/react-concept-framework) explores virtual DOM rendering, component state and routing in JavaScript.
 - My infrastructure projects cover [Terraform provisioning](https://github.com/Evans-portfolio/voyager), [Kubernetes clusters](https://github.com/Evans-portfolio/cluster-chronicles) and [GitOps delivery](https://github.com/Evans-portfolio/gitops-galaxy).
+
+## Security labs
+
+- [Polymorphic](security/polymorphic) — Go cryptography package with unit tests
+- [Encrypt-o-matic](security/encrypt-o-matic) — C# authenticated encryption demo
+- [Binary Fusion Lab](security/binary-fusion) — Python Mach-O inspector with C examples
